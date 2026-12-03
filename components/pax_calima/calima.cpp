@@ -90,7 +90,6 @@ void PaxCalima::gattc_event_handler(esp_gattc_cb_event_t event, esp_gatt_if_t ga
   request_read_values_();
   break;
 }
-}
 
 constexpr size_t SENSOR_STRUCTURE_SIZE = 12;
 
